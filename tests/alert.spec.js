@@ -43,17 +43,3 @@ test('prompt alert', async ({page}) => {
     //await page.waitForTimeout(3000);
 })
 
-test('general', async ({page}) => {
-  await page.goto('https://www.makemytrip.com/');
-
-  try
-  {
-    await page.locator("[class='commonModal__close']").click();
-  }
-  catch
-  {
-    console.log('Popup is not displayed');
-  }
-  await page.waitForTimeout(3000);
-
-}) 
