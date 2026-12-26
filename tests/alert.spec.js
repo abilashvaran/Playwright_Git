@@ -42,4 +42,3 @@ test('prompt alert', async ({page}) => {
     await page.locator('[id="promtButton"]').click();
     //await page.waitForTimeout(3000);
 })
-
